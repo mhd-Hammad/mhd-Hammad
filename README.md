@@ -3,6 +3,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi,+I'm+Muhammad+Hammad+%F0%9F%91%8B;AI%2FML+Engineer+%26+Researcher;Building+autonomous+agents+%26+multi-agent+systems;LLM+fine-tuning+%7C+RAG+%7C+MCP;Turning+messy+data+into+production-ready+intelligence" alt="Typing SVG" />
 
 <p>📍 Lahore, Pakistan</p>
+<a href="https://mhd-hammad.github.io/portfolio/"><img src="https://img.shields.io/badge/View_my_portfolio-8B7BFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="View my portfolio" /></a>
+
 
 </div>
 
@@ -221,3 +223,5 @@ A real-time classroom engagement monitor. Face landmarks become an engagement sc
 ## 📫 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hammad-592337259/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mhd--hammad.github.io-8B7BFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://mhd-hammad.github.io/portfolio/)
+
