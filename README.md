@@ -21,46 +21,43 @@ I build AI systems you can trust. They answer from real sources and show them, k
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mhd-Hammad/bank-multiagent"><b>bank-multiagent</b></a><br>
-A support chat for a fictional bank where specialist agents handle balances, statements and account changes. The model only prepares a change, and nothing runs until the customer presses Confirm.<br>
-<sub>LangGraph · FastAPI · React · PostgreSQL · MCP · Lakera Guard · Langfuse</sub>
+
+**[bank-multiagent](https://github.com/mhd-Hammad/bank-multiagent)**<br>
+Bank support agents that only act after the customer presses Confirm.<br>
+<sub>LangGraph · MCP · Lakera Guard · Langfuse</sub>
+
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mhd-Hammad/immigration-rag"><b>immigration-rag</b></a> · <a href="https://immigration-rag.coaade.app/">live demo</a><br>
-Cited answers on US employment-based immigration law for a law firm. Hybrid search over about 4,900 law clauses and 5,500 decision passages, with PII masking and citation checking.<br>
-<sub>LangGraph · FastAPI · React · Qdrant · PostgreSQL · Langfuse · AWS Bedrock</sub>
+
+**[immigration-rag](https://github.com/mhd-Hammad/immigration-rag)** · [demo](https://immigration-rag.coaade.app/)<br>
+Cited legal answers over about 10,400 law clauses and decisions.<br>
+<sub>LangGraph · Qdrant · AWS Bedrock · Langfuse</sub>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mhd-Hammad/mazdor"><b>mazdor</b></a><br>
-A terminal coding agent I built from scratch. It plans, edits files, runs commands in a sandbox, searches the web, and uses subagents and context summarization.<br>
-<sub>Python · Pydantic AI · Docker · Opik</sub>
+
+**[mazdor](https://github.com/mhd-Hammad/mazdor)**<br>
+A terminal coding agent built from scratch, with a sandbox and subagents.<br>
+<sub>Pydantic AI · Docker · Opik</sub>
+
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mhd-Hammad/mcp-knowledge-base"><b>mcp-knowledge-base</b></a> · <a href="https://pypi.org/project/sqlite-kb-mcp/">PyPI</a><br>
-An MCP server that gives an AI assistant a searchable knowledge base with tools, resources and prompts. Ranked SQLite FTS5 search, published on PyPI as <code>sqlite-kb-mcp</code>.<br>
+
+**[mcp-knowledge-base](https://github.com/mhd-Hammad/mcp-knowledge-base)** · [PyPI](https://pypi.org/project/sqlite-kb-mcp/)<br>
+An MCP server with ranked full-text search, published as `sqlite-kb-mcp`.<br>
 <sub>Python · MCP · SQLite</sub>
+
 </td>
 </tr>
 </table>
 
-## More
-
-- [rag-from-scratch](https://github.com/mhd-Hammad/rag-from-scratch): RAG without frameworks. Section-aware chunking with hybrid search reached a 93.3% hit rate in my test.
-- [VoxShield](https://github.com/mhd-Hammad/VoxShield): detecting AI-cloned voice notes with ResNet18, Grad-CAM and attention pooling.
-- [Engade](https://github.com/mhd-Hammad/Engade): real-time classroom engagement from face landmarks. Runs locally and stores no video.
-- [shipment-management-fastapi](https://github.com/mhd-Hammad/shipment-management-fastapi): shipment tracking API with JWT login, argon2 hashing and per-seller access.
-- [REVV](https://github.com/mhd-Hammad/REVV): seven hypercars as interactive 3D models with scroll animation. [Live site](https://revv-mu.vercel.app)
-- [HeartwoodDefense](https://github.com/mhd-Hammad/HeartwoodDefense): a 3D Unity 6 tower defense game for Android.
+**More:** [rag-from-scratch](https://github.com/mhd-Hammad/rag-from-scratch) (93.3% hit rate) · [VoxShield](https://github.com/mhd-Hammad/VoxShield) (AI voice-clone detection) · [Engade](https://github.com/mhd-Hammad/Engade) (classroom engagement) · [shipment-api](https://github.com/mhd-Hammad/shipment-management-fastapi) · [REVV](https://revv-mu.vercel.app) · [HeartwoodDefense](https://github.com/mhd-Hammad/HeartwoodDefense)
 
 ## How I build
 
-1. **Cite sources.** immigration-rag answers from retrieved law clauses and decisions, and checks its citations.
-2. **Mask personal data.** Names and account details are masked before the model sees them in immigration-rag and bank-multiagent.
-3. **Guard inputs.** Lakera Guard catches prompt injection in bank-multiagent, and mazdor runs commands in a sandbox.
-4. **Trace every step.** Langfuse records each step in immigration-rag and bank-multiagent, and Opik does it in mazdor.
-5. **A human approves actions.** In bank-multiagent the model prepares a change and the customer confirms it.
+`cite sources` · `mask personal data` · `guard inputs` · `trace every step` · `ask before acting`
 
 ## Stack
 
